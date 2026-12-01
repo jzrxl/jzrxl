@@ -2,7 +2,7 @@
 
 - Vercel — hosting & deployment
 - GitHub — version control
-- Acode w/ Alpine Linux terminal— mobile code editor
+- Acode w/ Alpine Linux terminal — mobile code editor
 - Arch Linux — daily driver
 
 ---
