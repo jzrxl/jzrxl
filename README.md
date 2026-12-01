@@ -1,8 +1,8 @@
-**Specs**
+**Setup**
 
 - Vercel — hosting & deployment
 - GitHub — version control
-- Acode — mobile code editor
+- Acode w/ Alpine Linux terminal— mobile code editor
 - Arch Linux — daily driver
 
 ---
