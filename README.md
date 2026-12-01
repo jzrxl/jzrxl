@@ -10,8 +10,8 @@
 **Builds**
 
 *Active*
-- jzrlcrd — with resume
-- freedomwallssu - freedom wall for ssu
+- card — with resume
+- freedomwall-site - freedom wall for ssu
 - SMAPILoader-Googleless - SMAPI Launcher without Google
 - LTECleanerFOSS-Shiz - lightweight cleaner app with shizuku
 
