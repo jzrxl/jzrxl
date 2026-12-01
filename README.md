@@ -10,7 +10,10 @@
 **Builds**
 
 *Active*
-- Portfolio — with resume
+- jzrlcrd — with resume
+- freedomwallssu - freedom wall for ssu
+- SMAPILoader-Googleless - SMAPI Launcher without Google
+- LTECleanerFOSS-Shiz - lightweight cleaner app with shizuku
 
 *Archive*
 - Interpretu — abandoned
